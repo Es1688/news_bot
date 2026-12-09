@@ -44,7 +44,7 @@ factory:
   include_keywords: []
   exclude_keywords: []
   llm:
-    base_url: "https://openrouter.ai/api/v1"
+    base_url: "https://api.selectel.ru/aig/v1"
     model: "qwen/qwen3.8-flash"
     timeout: 60
     max_tokens: 800
